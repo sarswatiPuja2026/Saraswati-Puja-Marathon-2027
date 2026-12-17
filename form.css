@@ -1,0 +1,697 @@
+
+/* =====================================
+   1. GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef2f7;
+    color: #1e293b;
+    padding: 30px 15px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   2. MAIN CONTAINER
+===================================== */
+
+.container {
+    max-width: 700px;
+    width: 100%;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =====================================
+   3. HEADER
+===================================== */
+
+.header {
+    background: linear-gradient(135deg, #102f5c, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.header h2 {
+    color: #fde68a;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #dbeafe;
+}
+
+
+/* =====================================
+   4. FORM CONTENT
+===================================== */
+
+.form-content {
+    padding: 30px;
+}
+
+.event-info {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 5px solid #2563eb;
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 28px;
+}
+
+.event-info h3 {
+    font-size: 18px;
+}
+
+
+/* =====================================
+   5. SECTION TITLES
+===================================== */
+
+.section-title {
+    font-size: 19px;
+    color: #1d4ed8;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+
+/* =====================================
+   6. FORM GROUPS
+===================================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group > label {
+    display: block;
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+
+/* =====================================
+   7. INPUTS AND SELECT
+===================================== */
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #1e293b;
+    background: #ffffff;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+textarea {
+    min-height: 95px;
+    resize: vertical;
+}
+
+
+/* =====================================
+   8. RADIO BUTTONS
+===================================== */
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.radio-group input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   9. PHOTO UPLOAD SECTION
+===================================== */
+
+.photo-upload-group {
+    margin-top: 20px;
+}
+
+.photo-upload-box {
+    border: 2px dashed #93c5fd;
+    background: #eff6ff;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.photo-upload-box:hover {
+    border-color: #2563eb;
+    background: #dbeafe;
+}
+
+.photo-upload-box input[type="file"] {
+    display: none;
+}
+
+.upload-label {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    color: #1d4ed8 !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+}
+
+.upload-icon {
+    font-size: 38px;
+}
+
+.upload-label small {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.photo-preview {
+    display: none;
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #2563eb;
+    margin: 18px auto 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =====================================
+   10. MEDICAL DISCLAIMER
+===================================== */
+
+.disclaimer {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 5px solid #f97316;
+    border-radius: 9px;
+    padding: 18px;
+    font-size: 14px;
+    color: #7c2d12;
+}
+
+.disclaimer p {
+    margin-bottom: 13px;
+}
+
+.disclaimer p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   11. CONSENT CHECKBOX
+===================================== */
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 22px 0;
+    padding: 15px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.consent input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.consent label {
+    font-size: 14px;
+    color: #334155;
+    cursor: pointer;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   12. SUBMIT BUTTON
+===================================== */
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* =====================================
+   13. MESSAGE
+===================================== */
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   14. FOOTER
+===================================== */
+
+.footer {
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    padding: 18px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   15. LARGE DESKTOP (1200px+)
+===================================== */
+
+@media screen and (min-width: 1200px) {
+
+    body {
+        padding: 40px 20px;
+    }
+
+    .container {
+        max-width: 750px;
+    }
+
+    .form-content {
+        padding: 35px;
+    }
+
+}
+
+
+/* =====================================
+   16. LAPTOP (769px - 1199px)
+===================================== */
+
+@media screen and (min-width: 769px) and (max-width: 1199px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .container {
+        max-width: 700px;
+    }
+
+}
+
+
+/* =====================================
+   17. TABLET (601px - 768px)
+===================================== */
+
+@media screen and (min-width: 601px) and (max-width: 768px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .container {
+        max-width: 620px;
+    }
+
+    .header {
+        padding: 30px 15px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .header h2 {
+        font-size: 23px;
+    }
+
+    .form-content {
+        padding: 25px;
+    }
+
+}
+
+
+/* =====================================
+   18. MOBILE PHONES (401px - 600px)
+===================================== */
+
+@media screen and (min-width: 401px) and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .header {
+        padding: 25px 12px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .header h2 {
+        font-size: 19px;
+    }
+
+    .header p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .form-content {
+        padding: 18px 13px;
+    }
+
+    .event-info {
+        padding: 12px;
+        margin-bottom: 20px;
+    }
+
+    .event-info h3 {
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        margin-top: 25px;
+        margin-bottom: 15px;
+    }
+
+    .form-group {
+        margin-bottom: 16px;
+    }
+
+    .form-group > label {
+        font-size: 13px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .radio-group {
+        gap: 15px;
+    }
+
+    .radio-group label {
+        font-size: 13px;
+    }
+
+    .disclaimer {
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    .consent {
+        padding: 12px;
+        gap: 9px;
+    }
+
+    .consent label {
+        font-size: 13px;
+    }
+
+    button {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    .photo-upload-box {
+        padding: 18px 10px;
+    }
+
+    .upload-icon {
+        font-size: 32px;
+    }
+
+    .photo-preview {
+        width: 110px;
+        height: 110px;
+    }
+
+    .footer {
+        padding: 14px 8px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* =====================================
+   19. SMALL MOBILE (341px - 400px)
+===================================== */
+
+@media screen and (min-width: 341px) and (max-width: 400px) {
+
+    body {
+        padding: 7px;
+    }
+
+    .header {
+        padding: 22px 10px;
+    }
+
+    .header h1 {
+        font-size: 19px;
+    }
+
+    .header h2 {
+        font-size: 17px;
+    }
+
+    .header p {
+        font-size: 9px;
+    }
+
+    .form-content {
+        padding: 15px 10px;
+    }
+
+    .section-title {
+        font-size: 15px;
+    }
+
+    .radio-group {
+        gap: 10px;
+    }
+
+    .radio-group label {
+        font-size: 12px;
+    }
+
+    .disclaimer {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .consent label {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =====================================
+   20. VERY SMALL MOBILE (320px - 340px)
+===================================== */
+
+@media screen and (max-width: 340px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .container {
+        border-radius: 8px;
+    }
+
+    .header {
+        padding: 20px 8px;
+    }
+
+    .header h1 {
+        font-size: 16px;
+    }
+
+    .header h2 {
+        font-size: 15px;
+    }
+
+    .header p {
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .form-content {
+        padding: 12px 8px;
+    }
+
+    .event-info h3 {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .radio-group {
+        gap: 8px;
+    }
+
+    .radio-group label {
+        font-size: 11px;
+    }
+
+    .disclaimer {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .consent {
+        padding: 10px;
+        gap: 7px;
+    }
+
+    .consent label {
+        font-size: 11px;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .photo-preview {
+        width: 95px;
+        height: 95px;
+    }
+
+}
