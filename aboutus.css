@@ -1,57 +1,401 @@
 
-/* ABOUT US LINK */
+/* =====================================
+   1. GOOGLE FONT
+===================================== */
 
-.about-link {
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* =====================================
+   2. GLOBAL RESET
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 30px 15px;
+
+    background:
+        linear-gradient(rgba(10, 15, 45, 0.82), rgba(20, 10, 55, 0.88)),
+        url('https://images.unsplash.com/photo-1502904550040-7534597429ae?auto=format&fit=crop&w=1920&q=85');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =====================================
+   3. MAIN CONTAINER
+===================================== */
+
+.container {
+    width: 100%;
+    max-width: 950px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border-radius: 22px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+
+    animation: fadeIn 0.8s ease;
+}
+
+
+/* =====================================
+   4. HEADER
+===================================== */
+
+.header {
     text-align: center;
-    padding: 15px;
-    background: #eff6ff;
+    padding: 45px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #141e75,
+        #512da8,
+        #8e24aa
+    );
+
+    color: white;
 }
 
-.about-link a {
-    color: #1d4ed8;
-    font-weight: bold;
-    text-decoration: none;
-    font-size: 15px;
+.header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
 }
 
-.about-link a:hover {
-    text-decoration: underline;
+.header h2 {
+    font-size: 27px;
+    font-weight: 700;
+    color: #ffdf6c;
+    margin-bottom: 8px;
 }
 
-/* ABOUT PAGE */
+.header p {
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   5. MAIN CONTENT
+===================================== */
+
+.form-content {
+    padding: 40px 50px;
+}
+
+.section-title {
+    color: #40208b;
+    font-size: 24px;
+    font-weight: 700;
+
+    margin-bottom: 18px;
+    padding-left: 14px;
+
+    border-left: 5px solid #ff9800;
+}
 
 .about-description {
-    font-size: 15px;
+    color: #444;
+    font-size: 16px;
     line-height: 1.9;
-    color: #475569;
-    margin-bottom: 18px;
+
+    margin-bottom: 20px;
     text-align: justify;
 }
 
+
+/* =====================================
+   6. EVENT HIGHLIGHTS
+===================================== */
+
 .about-list {
-    padding-left: 25px;
-    margin: 15px 0 25px;
-    line-height: 2.2;
-    color: #334155;
+    list-style: none;
+    margin: 20px 0 30px;
 }
 
 .about-list li {
-    padding-left: 5px;
+    position: relative;
+
+    background: #f3efff;
+    color: #333;
+
+    padding: 13px 15px 13px 45px;
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+    font-size: 15px;
+
+    transition: all 0.3s ease;
 }
+
+.about-list li::before {
+    content: "✓";
+
+    position: absolute;
+    left: 16px;
+
+    color: #ffffff;
+    background: #6a35bd;
+
+    width: 22px;
+    height: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.about-list li:hover {
+    background: #e4d8ff;
+    transform: translateX(7px);
+}
+
+
+/* =====================================
+   7. EVENT INFO
+===================================== */
+
+.event-info {
+    text-align: center;
+
+    padding: 28px 15px;
+    margin: 30px 0;
+
+    background: linear-gradient(
+        135deg,
+        #fff3cd,
+        #ffe0a3
+    );
+
+    border: 2px dashed #e69a00;
+    border-radius: 15px;
+}
+
+.event-info h3 {
+    color: #8b3c00;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.event-info p {
+    color: #704000;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+
+/* =====================================
+   8. REGISTER BUTTON
+===================================== */
 
 .register-btn {
     display: block;
-    text-align: center;
-    text-decoration: none;
-    background: #2563eb;
+    width: fit-content;
+
+    margin: 25px auto 10px;
+    padding: 15px 40px;
+
+    background: linear-gradient(
+        135deg,
+        #ff9800,
+        #f44336
+    );
+
     color: white;
-    padding: 14px;
-    border-radius: 8px;
-    font-weight: bold;
-    margin-top: 20px;
-    transition: 0.3s;
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    border-radius: 50px;
+
+    box-shadow: 0 6px 18px rgba(244, 67, 54, 0.3);
+
+    transition: all 0.3s ease;
 }
 
-.back-button:hover {
-    background: #1d4ed8;
+.register-btn:hover {
+    transform: translateY(-4px) scale(1.04);
+
+    background: linear-gradient(
+        135deg,
+        #f44336,
+        #b71c1c
+    );
+
+    box-shadow: 0 10px 25px rgba(244, 67, 54, 0.4);
+}
+
+
+/* =====================================
+   9. FOOTER
+===================================== */
+
+.footer {
+    text-align: center;
+
+    padding: 20px 15px;
+
+    background: #17133e;
+    color: white;
+
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* =====================================
+   10. ANIMATION
+===================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =====================================
+   11. TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 12px;
+        background-attachment: scroll;
+    }
+
+    .header {
+        padding: 35px 15px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .header h2 {
+        font-size: 23px;
+    }
+
+    .form-content {
+        padding: 30px 25px;
+    }
+
+    .section-title {
+        font-size: 21px;
+    }
+
+    .about-description {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =====================================
+   12. MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px 8px;
+    }
+
+    .container {
+        border-radius: 15px;
+    }
+
+    .header {
+        padding: 30px 12px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    .header h2 {
+        font-size: 19px;
+    }
+
+    .header p {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .form-content {
+        padding: 25px 17px;
+    }
+
+    .section-title {
+        font-size: 19px;
+        padding-left: 10px;
+    }
+
+    .about-description {
+        font-size: 14px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    .about-list li {
+        font-size: 13px;
+        padding: 12px 10px 12px 40px;
+    }
+
+    .event-info {
+        padding: 22px 10px;
+    }
+
+    .event-info h3 {
+        font-size: 20px;
+    }
+
+    .event-info p {
+        font-size: 14px;
+    }
+
+    .register-btn {
+        width: 100%;
+        text-align: center;
+
+        padding: 14px 15px;
+        font-size: 15px;
+    }
+
+    .footer {
+        font-size: 12px;
+    }
+
 }
