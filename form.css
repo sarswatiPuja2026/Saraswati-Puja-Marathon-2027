@@ -1,0 +1,705 @@
+
+/* =====================================
+   1. GLOBAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #eef2f7;
+    color: #1e293b;
+    padding: 30px 20px;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,.10);
+}
+
+
+/* =====================================
+   2. HEADER
+===================================== */
+
+.header {
+    background: linear-gradient(135deg, #102f5c, #2563eb);
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.logo {
+    color: white;
+    font-size: 21px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.about-link {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 7px;
+    padding: 7px 17px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.about-link:hover {
+    background: white;
+    color: #1d4ed8;
+}
+
+.header-content {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.header h2 {
+    color: #fde68a;
+    font-size: 27px;
+    margin: 5px 0;
+}
+
+.header-content p {
+    color: #dbeafe;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   3. FORM CONTENT
+===================================== */
+
+.form-content {
+    padding: 35px;
+}
+
+.event-info {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 5px solid #2563eb;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 30px;
+}
+
+.event-info h3 {
+    font-size: 19px;
+}
+
+.event-info p {
+    font-size: 14px;
+}
+
+.section-title {
+    color: #1d4ed8;
+    font-size: 21px;
+    margin: 32px 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #dbeafe;
+}
+
+
+/* =====================================
+   4. PERSONAL DETAILS LAYOUT
+===================================== */
+
+.top-details-grid {
+    display: grid;
+    grid-template-columns: 72.5% 27.5%;
+    align-items: stretch;
+    gap: 0;
+    border: 2px solid white;
+}
+
+/* Left column */
+
+.personal-fields {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #cfd6e9;
+    border-right: 2px solid white;
+}
+
+.personal-group {
+    padding: 14px 16px;
+    margin: 0;
+    border-bottom: 3px solid white;
+    background: #cfd6e9;
+}
+
+.personal-group:nth-child(even) {
+    background: #e9eaf3;
+}
+
+
+/* =====================================
+   5. COMMON INPUTS
+===================================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group > label {
+    display: block;
+    font-size: 14px;
+    font-weight: 650;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #1e293b;
+    background: white;
+    outline: none;
+    transition: .25s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #94a3b8;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* =====================================
+   6. PHOTO AND SIGNATURE COLUMN
+===================================== */
+
+.upload-column {
+    display: grid;
+    grid-template-rows: 3fr 1fr;
+    min-width: 0;
+    min-height: 420px;
+    background: #4775c2;
+}
+
+.upload-box {
+    min-height: 0;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    background: #4775c2;
+    overflow: hidden;
+}
+
+.photo-box {
+    border-bottom: 3px solid white;
+}
+
+.signature-box {
+    border-bottom: 3px solid white;
+}
+
+.upload-heading {
+    display: block;
+    color: white !important;
+    font-size: 19px !important;
+    font-weight: 750 !important;
+    margin-bottom: 10px !important;
+    cursor: pointer;
+}
+
+.upload-box input[type="file"] {
+    display: none;
+}
+
+.upload-area {
+    flex: 1;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+    color: white !important;
+    font-weight: 700 !important;
+    cursor: pointer;
+    margin: 0 !important;
+}
+
+.upload-icon {
+    font-size: 45px;
+}
+
+.upload-area small,
+.signature-upload-area small {
+    color: #e0eaff;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.signature-upload-area {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    color: white !important;
+    font-weight: 700 !important;
+    cursor: pointer;
+    margin: 0 !important;
+}
+
+.photo-preview {
+    display: none;
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin: 5px auto;
+}
+
+.signature-preview {
+    display: none;
+    width: 100%;
+    max-width: 150px;
+    height: 38px;
+    object-fit: contain;
+    background: white;
+    margin: 5px auto;
+}
+
+
+/* =====================================
+   7. GENDER SECTION
+===================================== */
+
+.gender-section {
+    margin-top: auto;
+    width: 100%;
+    background: #cfd6e9;
+    border-bottom: 3px solid white;
+}
+
+.gender-title {
+    display: block;
+    padding: 8px 15px 2px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.gender-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+}
+
+.gender-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    min-height: 58px;
+    background: #cfd6e9;
+    border-right: 1px solid #4775c2;
+    color: #111827;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.gender-box:last-child {
+    border-right: none;
+}
+
+.gender-box input {
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   8. CONTACT DETAILS GRID
+===================================== */
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 22px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =====================================
+   9. MEDICAL DISCLAIMER
+===================================== */
+
+.disclaimer {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-left: 5px solid #f97316;
+    border-radius: 9px;
+    padding: 18px;
+    font-size: 14px;
+    color: #7c2d12;
+}
+
+.disclaimer p {
+    margin-bottom: 13px;
+}
+
+.disclaimer p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   10. CONSENT
+===================================== */
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 24px 0;
+    padding: 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.consent input {
+    width: 19px;
+    height: 19px;
+    margin-top: 3px;
+    flex-shrink: 0;
+    accent-color: #2563eb;
+}
+
+.consent label {
+    font-size: 14px;
+    color: #334155;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   11. SUBMIT BUTTON
+===================================== */
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover:not(:disabled) {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   12. FOOTER
+===================================== */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.footer a {
+    display: inline-block;
+    margin-top: 5px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 650;
+}
+
+
+/* =====================================
+   13. TABLET
+===================================== */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .form-content {
+        padding: 22px;
+    }
+
+    .top-details-grid {
+        grid-template-columns: 68% 32%;
+    }
+
+    .upload-column {
+        min-height: 400px;
+    }
+
+    .upload-box {
+        padding: 10px;
+    }
+
+    .upload-heading {
+        font-size: 16px !important;
+    }
+
+    .gender-box {
+        font-size: 14px;
+        gap: 5px;
+    }
+
+}
+
+
+/* =====================================
+   14. MOBILE
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 7px;
+    }
+
+    .container {
+        border-radius: 10px;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .about-link {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+
+    .header-content {
+        padding: 25px 10px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .header h2 {
+        font-size: 19px;
+    }
+
+    .header-content p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .form-content {
+        padding: 16px 12px;
+    }
+
+    .section-title {
+        font-size: 17px;
+    }
+
+    /* Mobile personal layout */
+
+    .top-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .personal-fields {
+        border-right: none;
+    }
+
+    .personal-group {
+        padding: 12px;
+    }
+
+    .gender-title {
+        font-size: 13px;
+    }
+
+    .gender-box {
+        min-height: 55px;
+        font-size: 14px;
+        gap: 5px;
+    }
+
+    .gender-box input {
+        width: 15px;
+        height: 15px;
+    }
+
+    /* Mobile uploads */
+
+    .upload-column {
+        grid-template-rows: 220px 100px;
+        min-height: 320px;
+    }
+
+    .photo-box {
+        min-height: 220px;
+    }
+
+    .signature-box {
+        min-height: 100px;
+    }
+
+    .upload-box {
+        padding: 12px;
+    }
+
+    .upload-heading {
+        font-size: 16px !important;
+    }
+
+    .upload-icon {
+        font-size: 35px;
+    }
+
+    /* Other form fields */
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group > label {
+        font-size: 13px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    input[type="date"],
+    select,
+    textarea {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .disclaimer {
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    .consent {
+        padding: 12px;
+        gap: 9px;
+    }
+
+    .consent label {
+        font-size: 12px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =====================================
+   15. SMALL MOBILE
+===================================== */
+
+@media screen and (max-width: 360px) {
+
+    .form-content {
+        padding: 12px 9px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+
+    .header h2 {
+        font-size: 16px;
+    }
+
+    .gender-box {
+        font-size: 12px;
+        gap: 3px;
+    }
+
+}

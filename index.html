@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saraswati Puja Marathon 2027</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="/index.html" class="logo">SPM 2027</a>
+            <a href="aboutus.html" class="about-link">About Us</a>
+            
+        </nav>
+
+        <div class="header-content">
+            <h1>SARASWATI PUJA 2027</h1>
+            <h2>MARATHON - 5 KM</h2>
+            <p>PARTICIPANT REGISTRATION FORM</p>
+        </div>
+    </header>
+
+    <main class="form-content">
+
+        <div class="event-info">
+            <h3>🏃 Marathon Distance: 5 KM</h3>
+            <p>Kartik Asthan, Bharatkhand</p>
+        </div>
+
+        <form id="marathonForm">
+
+            <!-- 1. PERSONAL DETAILS -->
+
+            <h3 class="section-title">1. Personal Details</h3>
+
+            <div class="top-details-grid">
+
+                <!-- LEFT COLUMN -->
+
+                <div class="personal-fields">
+
+                    <div class="form-group personal-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName"
+                               required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group personal-group">
+                        <label for="fatherName">Father's Name *</label>
+                        <input type="text" id="fatherName" name="fatherName"
+                               required placeholder="Enter father's name">
+                    </div>
+
+                    <div class="form-group personal-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+
+                    <!-- GENDER -->
+
+                    <div class="gender-section">
+
+                        <label class="gender-title">Gender *</label>
+
+                        <div class="gender-options">
+
+                            <label class="gender-box">
+                                <input type="radio" name="gender"
+                                       value="Male" required>
+                                <span>Male</span>
+                            </label>
+
+                            <label class="gender-box">
+                                <input type="radio" name="gender"
+                                       value="Female">
+                                <span>Female</span>
+                            </label>
+
+                            <label class="gender-box">
+                                <input type="radio" name="gender"
+                                       value="Other">
+                                <span>Other</span>
+                            </label>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+
+                <div class="upload-column">
+
+                    <!-- PHOTO -->
+
+                    <div class="upload-box photo-box">
+
+                        <label class="upload-heading" for="participantPhoto">
+                            Upload Photo *
+                        </label>
+
+                        <input type="file" id="participantPhoto"
+                               name="participantPhoto"
+                               accept="image/jpeg,image/png,image/webp"
+                               required>
+
+                        <label for="participantPhoto" class="upload-area">
+                            <span class="upload-icon">📸</span>
+                            <span>Choose Photo</span>
+                            <small>JPG, PNG or WEBP</small>
+                            <small>Maximum 5 MB</small>
+                        </label>
+
+                        <img id="photoPreview" class="photo-preview"
+                             alt="Photo Preview">
+
+                    </div>
+
+                    <!-- SIGNATURE -->
+
+                    <div class="upload-box signature-box">
+
+                        <label class="upload-heading"
+                               for="participantSignature">
+                            Upload Signature *
+                        </label>
+
+                        <input type="file" id="participantSignature"
+                               name="participantSignature"
+                               accept="image/jpeg,image/png"
+                               required>
+
+                        <label for="participantSignature"
+                               class="signature-upload-area">
+                            <span>✍️ Choose Signature</span>
+                            <small>JPG / PNG - Maximum 2 MB</small>
+                        </label>
+
+                        <img id="signaturePreview"
+                             class="signature-preview"
+                             alt="Signature Preview">
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- 2. CONTACT AND ADDRESS -->
+
+            <h3 class="section-title">2. Contact & Address Details</h3>
+
+            <div class="details-grid">
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number *</label>
+                    <input type="tel" id="mobile" name="mobile"
+                           maxlength="10" pattern="[6-9][0-9]{9}"
+                           required placeholder="10 digit mobile number">
+                </div>
+
+                <div class="form-group">
+                    <label for="whatsapp">WhatsApp Number</label>
+                    <input type="tel" id="whatsapp" name="whatsapp"
+                           maxlength="10" pattern="[6-9][0-9]{9}"
+                           placeholder="WhatsApp number (optional)">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter email address">
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country *</label>
+                    <select id="country" name="country" required>
+                        <option value="">Select Country</option>
+                        <option value="India">India</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="indiaStateGroup">
+                    <label for="state">State / Union Territory *</label>
+                    <select id="state" name="state" required disabled>
+                        <option value="">Select State / UT</option>
+                    </select>
+                </div>
+
+                <div class="form-group hidden" id="otherCountryGroup">
+                    <label for="otherCountry">Country Name *</label>
+                    <input type="text" id="otherCountry"
+                           name="otherCountry" placeholder="Enter country name">
+                </div>
+
+                <div class="form-group hidden" id="otherStateGroup">
+                    <label for="otherState">State / Province *</label>
+                    <input type="text" id="otherState"
+                           name="otherState" placeholder="Enter state">
+                </div>
+
+                <div class="form-group" id="indiaDistrictGroup">
+                    <label for="district">District *</label>
+                    <select id="district" name="district" required disabled>
+                        <option value="">Select District</option>
+                    </select>
+                </div>
+
+                <div class="form-group hidden" id="otherDistrictGroup">
+                    <label for="otherDistrict">District / City *</label>
+                    <input type="text" id="otherDistrict"
+                           name="otherDistrict" placeholder="Enter district or city">
+                </div>
+
+                <div class="form-group">
+                    <label for="city">Village / City *</label>
+                    <input type="text" id="city" name="city"
+                           required placeholder="Enter village or city">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="address">Full Address *</label>
+                <textarea id="address" name="address" required
+                          placeholder="Enter your complete address"></textarea>
+            </div>
+
+            <!-- 3. EMERGENCY CONTACT -->
+
+            <h3 class="section-title">3. Emergency Contact Details</h3>
+
+            <div class="details-grid">
+
+                <div class="form-group">
+                    <label for="emergencyName">Emergency Contact Person Name *</label>
+                    <input type="text" id="emergencyName"
+                           name="emergencyName" required
+                           placeholder="Enter contact person's name">
+                </div>
+
+                <div class="form-group">
+                    <label for="emergencyMobile">Emergency Contact Number *</label>
+                    <input type="tel" id="emergencyMobile"
+                           name="emergencyMobile" maxlength="10"
+                           pattern="[6-9][0-9]{9}" required
+                           placeholder="10 digit mobile number">
+                </div>
+
+                <div class="form-group">
+                    <label for="relationship">Relationship *</label>
+                    <select id="relationship" name="relationship" required>
+                        <option value="">Select Relationship</option>
+                        <option value="Father">Father</option>
+                        <option value="Mother">Mother</option>
+                        <option value="Brother">Brother</option>
+                        <option value="Sister">Sister</option>
+                        <option value="Guardian">Guardian</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="guardianName">
+                        Parent / Guardian Name (For participants under 18)
+                    </label>
+                    <input type="text" id="guardianName"
+                           name="guardianName"
+                           placeholder="Enter parent or guardian name">
+                </div>
+
+            </div>
+
+            <!-- 4. MARATHON EXPERIENCE -->
+
+            <h3 class="section-title">4. Marathon Experience</h3>
+
+            <div class="form-group">
+                <label for="experience">
+                    Have you participated in a marathon before?
+                </label>
+                <select id="experience" name="previousExperience">
+                    <option value="">Select an option</option>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+            </div>
+
+            <!-- 5. MEDICAL DISCLAIMER -->
+
+            <h3 class="section-title">
+                5. Medical Disclaimer & Participant Responsibility
+            </h3>
+
+            <div class="disclaimer">
+
+                <p>
+                    I am voluntarily participating in the Saraswati Puja
+                    Marathon (5 KM). I understand that running may involve
+                    physical exertion, fatigue, injury or health-related
+                    complications.
+                </p>
+
+                <p>
+                    I confirm that I will consider my physical fitness and
+                    health condition before participating. I will stop
+                    running and seek assistance if I feel unwell.
+                </p>
+
+                <p>
+                    I understand that I am responsible for assessing my
+                    own fitness and health condition before participating
+                    and for following the event safety instructions.
+                </p>
+
+                <p>
+                    The organizers will take reasonable safety precautions
+                    and make reasonable efforts to provide assistance in
+                    an emergency. The organizers' responsibilities will
+                    be governed by applicable law. This declaration does
+                    not waive any legal rights.
+                </p>
+
+            </div>
+
+            <!-- 6. CONSENT -->
+
+            <div class="consent">
+                <input type="checkbox" id="consent"
+                       name="consent" required>
+
+                <label for="consent">
+                    I have read and understood the above disclaimer.
+                    I voluntarily agree to participate in the marathon,
+                    confirm that I am responsible for assessing my own
+                    fitness, and agree to follow all event safety rules. *
+                </label>
+            </div>
+
+            <!-- SUBMIT -->
+
+            <div class="form-group">
+                <button type="submit" id="submitBtn" disabled>
+                    Submit Registration
+                </button>
+            </div>
+
+            <p id="message" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <p>Saraswati Puja Marathon 2027 | 5 KM</p>
+        <a href="aboutus.html">About Us</a>
+    </footer>
+
+</div>
+
+<script src="form.js"></script>
+
+</body>
+</html>
