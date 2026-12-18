@@ -1,0 +1,57 @@
+
+/* ABOUT US LINK */
+
+.about-link {
+    text-align: center;
+    padding: 15px;
+    background: #eff6ff;
+}
+
+.about-link a {
+    color: #1d4ed8;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.about-link a:hover {
+    text-decoration: underline;
+}
+
+/* ABOUT PAGE */
+
+.about-description {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #475569;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.about-list {
+    padding-left: 25px;
+    margin: 15px 0 25px;
+    line-height: 2.2;
+    color: #334155;
+}
+
+.about-list li {
+    padding-left: 5px;
+}
+
+.back-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #1d4ed8;
+}
